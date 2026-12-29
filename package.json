@@ -1,0 +1,1 @@
+{"name":"gha-lan-cache","version":"0.1.0","private":true,"scripts":{"cdk":"cdk"},"dependencies":{"aws-cdk-lib":"2.180.0","constructs":"10.4.2"},"devDependencies":{"aws-cdk":"2.1152.0"}}
